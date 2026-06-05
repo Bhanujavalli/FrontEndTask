@@ -1,0 +1,76 @@
+<html>
+    <head>
+       
+        <link rel="stylesheet" href="bootstrap-5.0.2-dist\css\bootstrap.min.css">
+        <script src="bootstrap-5.0.2-dist\js\bootstrap.min.js"></script>
+        <script src="bootstrap-5.0.2-dist\js\bootstrap.bundle.min.js"></script>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css">
+        <style>
+            body{
+                background: linear-gradient(135deg, #fdfbf7 0%, #e1eec3 100%);
+            }
+        </style>
+    </head>
+    <body >
+        <h1 class="text-center m-5">Registration Form</h1>
+        <form class="row g-3 border bg-white rounded shadow" style="width: 900px; margin-left: 490px;">
+            <div class="col-6">
+            <label for="fullname" class="form-label">Full Name</label>
+            <input type="text" class="form-control" id="fullname">
+            </div>
+            <div class="col-6">
+            <label for="rno" class="form-label">Rollno</label>
+            <input type="text" class="form-control" id="rno" required>
+            </div>
+            <div class="col-12">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" class="form-control" id="email">
+            </div>
+            <div class="col-4">
+            <label for="no" class="form-label">Mobile</label>
+            <input type="tel" class="form-control" id="no" minlength="10" maxlength="10" >
+            </div>
+            <div class="col-4">
+            <label for="gender" class="form-label">Gender</label>
+            <select name="" id="gender" class="form-select">
+                <option selected></option>
+                <option >Male</option>
+                <option >FeMale</option>
+                <option >Other</option>
+            </select>
+            </div><div class="col-4">
+            <label for="Branch" class="form-label">Branch</label>
+            <select name="" id="Branch" class="form-select">
+                <option selected></option>
+                <option >Computer science</option>
+                <option >Machine learning</option>
+                <option >Data science</option>
+            </select>
+            </div>
+            <div class="col-6">
+            <label for="add" class="form-label">Address</label>
+            <textarea id="add" class="form-control" rows="3"></textarea>
+            </div>
+            <div class="col-6">
+            <label for="dob" class="form-label">Date of Birth</label>
+            <input type="date" class="form-control" id="dob">
+            </div>
+            <div class="col">
+                <label for="im" class="form-label">Uplaod Image</label>
+                <div class="input-group">
+                    <span class="input-group-text">Upload</span>
+                <input type="file" id="im" class="form-control" accept="image/*">
+                </div>
+            </div>
+            <div class="col-6"></div>
+            <div class="col-6 ">
+                <div class="form-check ">
+                    <label for="check" class="form-check-label">Terms and Conditions</label>
+                    <input type="checkbox" class="form-check-input" id="check">
+                </div>
+            </div>
+            <div class="col-6"></div>
+            <button type="submit" class="btn  btn-info mt-5 " style="width: 200px; margin-left: 360px;">Register</button>
+        </form>
+    </body>
+</html>
