@@ -1,0 +1,30 @@
+<html>
+    <head>
+        <style>
+            body{
+                background: linear-gradient(rgb(31, 205, 227),white);
+            }
+        </style>
+        <link rel="stylesheet" href="bootstrap-5.0.2-dist\css\bootstrap.min.css">
+        <script src="bootstrap-5.0.2-dist\js\bootstrap.min.js"></script>
+        <script src="bootstrap-5.0.2-dist\js\bootstrap.bundle.min.js"></script>
+    </head>
+    <body >
+        <h3 class="text-center">Contact US</h3>
+        <form class="m-5 border rounded shadow p-5 bg-info">
+            <label for="name" class="form-label">Name</label>
+            <input type="text" class="form-control" id="name">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" class="form-control" id="email">
+            <label for="subject" class="form-label">Subject</label>
+            <input type="text" class="form-control" id="subject">
+            <label for="msg" class="form-label">Message</label>
+            <textarea  id="msg" class="form-control" rows="3"></textarea>
+            <button type="button" class="btn btn-primary mt-5">Submit</button>
+        </form>
+        <div class="alert alert-success" role="alert">
+            Your meassage has been sent successfully
+
+        </div>
+    </body>
+</html>
